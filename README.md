@@ -1,27 +1,27 @@
-# Gioco-Stime
+# A OCCHIO! — GitHub Update v1.2
 
-File pronti per GitHub e Render.
+## Implementazioni
+- Nickname scelto dal partecipante e inviato automaticamente alla lobby Master.
+- Nickname ricordato localmente.
+- Blocco dei nickname duplicati.
+- Chi atterra su BONUS sceglie carta e destinatario dalla propria lavagnetta.
+- Chi atterra su MALUS sceglie il destinatario dalla propria lavagnetta.
+- Le altre lavagnette restano in sola lettura.
+- Diciture BONUS e MALUS sempre complete.
 
-## File da mantenere nella root del repository
+## Fix Anti-Sapientone
+- Corretto errore JavaScript nella casella Fenomeno/Anti-Sapientone.
+- Distanza reale ed effettiva separate.
+- Classifica, punti e movimento usano lo stesso valore effettivo.
+- Protezione da doppia assegnazione dei punti.
+- Malus permanenti non duplicabili.
 
-- game.html
-- server.js
-- package.json
-- .gitignore
+## Curiosità
+Le domande supportano `f` per la curiosità specifica e `fs` per la fonte:
+`{cat:"...", q:"...", a:123, u:"...", f:"...", fs:"..."}`
 
-`server-js.txt` è solo una copia di emergenza per aprire il codice da iPhone.
-Non serve a Render.
+Il gioco non deve generare curiosità casuali: ogni voce va verificata editorialmente.
 
-## Render
-
-- Environment: Node
-- Build Command: `npm install`
-- Start Command: `npm start`
-- Root Directory: lasciare vuoto
-
-## Indirizzi
-
-- `/` apre il gioco principale e crea automaticamente una stanza
-- `/gioco` apre il gioco principale
-- `/lavagnetta` apre la lavagnetta
-- `/lavagnetta?c=CODICE` apre la lavagnetta con il codice stanza già compilato
+## Deploy
+Sostituire tutti i file nella root GitHub, poi su Render:
+Manual Deploy → Clear build cache & deploy.
